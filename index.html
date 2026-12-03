@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud & DevOps Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background: #ffffff; color: #111111; line-height: 1.6; }
+    nav { background: #111; color: #fff; padding: 15px 8%; display: flex; justify-content: space-between; position: sticky; top: 0; }
+    nav a { color: #fff; text-decoration: none; margin-left: 20px; font-size: 14px; }
+    section { padding: 50px 8%; border-bottom: 1px solid #e5e5e5; max-width: 1100px; margin: auto; }
+    h1 { font-size: 36px; margin-bottom: 10px; }
+    h2 { font-size: 24px; margin-bottom: 20px; border-left: 4px solid #111; padding-left: 10px; }
+    .btn { display: inline-block; padding: 10px 20px; background: #111; color: #fff; text-decoration: none; border-radius: 5px; margin-top: 15px; margin-right: 10px; font-size: 14px; }
+    .btn-outline { background: #fff; color: #111; border: 1px solid #111; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; background: #fafafa; }
+    .card h3 { margin-bottom: 10px; font-size: 18px; }
+    .tag { display: inline-block; background: #e9e9e9; padding: 4px 10px; border-radius: 4px; font-size: 12px; margin: 3px; }
+    ul { padding-left: 18px; color: #444; font-size: 14px; }
+    li { margin-bottom: 6px; }
+    footer { text-align: center; padding: 30px; background: #111; color: #fff; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <strong>&lt;DEVOPS PORTFOLIO /&gt;</strong>
+    <div>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="resume.pdf" target="_blank">Resume PDF</a>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <h1>Hi, I'm Maila Srilakshmi</h1>
+    <p><strong>AWS Cloud & DevOps Engineer (Fresher)</strong></p>
+    <p style="margin-top:10px; color:#444;">Computer Science graduate skilled in Linux, Docker, Kubernetes, AWS, Terraform, and CI/CD pipelines.</p>
+    <a href="#projects" class="btn">View Projects</a>
+    <a href="https://github.com" target="_blank" class="btn btn-outline">GitHub</a>
+    <a href="https://linkedin.com" target="_blank" class="btn btn-outline">LinkedIn</a>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Cloud (AWS)</h3>
+        <span class="tag">EC2</span><span class="tag">VPC</span><span class="tag">IAM</span><span class="tag">S3</span><span class="tag">RDS</span><span class="tag">ECR</span><span class="tag">ECS</span><span class="tag">EKS</span>
+      </div>
+      <div class="card">
+        <h3>Containers & Orchestration</h3>
+        <span class="tag">Docker</span><span class="tag">Docker Compose</span><span class="tag">Kubernetes</span><span class="tag">Helm</span><span class="tag">Argo CD</span>
+      </div>
+      <div class="card">
+        <h3>CI/CD & IaC</h3>
+        <span class="tag">Terraform</span><span class="tag">GitHub Actions</span><span class="tag">Jenkins</span><span class="tag">Git</span><span class="tag">Maven</span>
+      </div>
+      <div class="card">
+        <h3>Monitoring & Scripting</h3>
+        <span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">CloudWatch</span><span class="tag">Linux</span><span class="tag">Bash</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Hands-On Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1. AWS EKS Java Deployment with GitOps</h3>
+        <ul>
+          <li>Provisioned EKS cluster and custom VPC using Terraform.</li>
+          <li>Containerized Java app with Docker and pushed to Amazon ECR.</li>
+          <li>Configured Argo CD for GitOps and Prometheus/Grafana for monitoring.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>2. Automated CI/CD & ECS Deployment</h3>
+        <ul>
+          <li>Built GitHub Actions pipeline with Maven build and Trivy security scan.</li>
+          <li>Pushed scanned Docker images to ECR and deployed to ECS Fargate.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>3. Three-Tier Web App via Terraform</h3>
+        <ul>
+          <li>Automated VPC (10.0.0.0/16) with public and private subnets.</li>
+          <li>Configured ALB, Auto Scaling Group, EC2 instances, and RDS MySQL.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Internships & Education</h2>
+    <div class="card" style="margin-bottom:15px;">
+      <h3>Web Development Intern — Edubot</h3>
+      <p style="font-size:14px; color:#555;">May 2025 – July 2025 | Remote</p>
+    </div>
+     <div class="card" style="margin-bottom:15px;">
+      <h3>Cyber Security Intern — ExcelR</h3>
+      <p style="font-size:14px; color:#555;">June 2024 – July 2024 | Remote</p>
+      <ul style="margin-top:8px;">
+        <li>Completed a six-week internship gaining hands-on exposure to core cybersecurity concepts and security best practices.</li>
+      </ul>
+    </div>
+    <div class="card">
+  
+          <h3>B.Tech in Computer Science & Engineering — Sree Vahini Institute of Science & Technology</h3>
+      <p style="font-size:14px; color:#555;">2022 – 2026 | CGPA: 7.5/10</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>, Hyderabad, India | [mailasrilakshmi2005@gmail.com] | +91 9618525004</p>
+  </footer>
+
+</body>
+</html>
